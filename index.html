@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт-визитка</title>
+    <link rel="stylesheet" href="/CSS/normolize.css">
+    <link rel="stylesheet" href="/CSS/style.css">
+    
+    
+</head>
+<body class="body">
+    <div class="header">
+        <div class="header__container container">
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item nav__item--active">
+                        <a href="" class="nav__link ">Обо мне</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="" class="nav__link">Мои проекты</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="" class="nav__link">Мои скилы</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </div>
+    <div class="about-me">
+        <div class="about-me__container container">
+            <div class="about-me__content">
+                <h1 class="about-me__title title">Дмитрий Зонов</h1>
+                <p class="about-me__description">Фронтенд разработчик</p>
+                <form action="https://jsonplaceholder.typicode.com/posts" class="form" >
+                
+                   <div class="form__container-name">
+                        <input required="" type="text" name="text" class="form__input-name">
+                        <label class="form__label-name">Ваше имя</label>
+                    </div>
+                    
+                    
+                    <div class="form__container-email">
+                        <input required="" type="email" name="text" class="form__input-email">
+                        <label class="form__label-email">Ваш e-mail</label>
+                    </div>
+
+                    <button class="form__button button ">
+                     Связаться
+                    </button>
+                </form>
+            </div>
+            
+            <img src="/img/i.png" alt="" class="about-me__img">
+        </div>
+    </div>
+
+    <div class="projects">
+        <div class="projects__container container">
+            <h1 class="projects__title title">Мои проекты</h1>
+            <div class="projects__content">
+
+                 <div class="projects__row">
+                    <ul class="projects__list">
+                        <li class="card">
+                           <img class="card__img" src="/img/8d390874399e278758c7d0f69203a88a.jpg" alt="">
+                           <div class="card__content card__content--youtube">
+                             <p class="card__title card__title--youtube">You Tube</p>
+                              <p class="card__description card__description--youtube">Один из крупнейших видеохостингов в мире.</p>
+                           </div>
+                        </li>
+                    
+                    
+                        <li class="card">
+                          <img class="card__img" src="/img/вк.png" alt="">
+                          <div class="card__content card__content--vk">
+                             <p class="card__title">ВК</p>
+                             <p class="card__description">Работал в команде с Дуровым.</p>
+                          </div>
+                        </li>
+
+
+                        <li class="card">
+                          <img class="card__img" src="/img/Instagram-Logo.png" alt="">
+                          <div class="card__content card__content--insta">
+                             <p class="card__title">Инста</p>
+                             <p class="card__description">Тут фотки твоей бывшей.</p>
+                          </div>
+                        </li>
+                    </ul>
+                     
+                 </div>
+
+                 <div class="projects__row">
+                    <ul class="projects__list">
+                        <li class="card">
+                           <img class="card__img" src="/img/Кинопоиск.png" alt="">
+                           <div class="card__content card__content--kinopoisk">
+                             <p class="card__title">Кинопоиск</p>
+                              <p class="card__description">Крутейший онлайн кинотеатр</p>
+                           </div>
+                        </li>
+                    
+                    
+                        <li class="card">
+                          <img class="card__img" src="/img/Тик ток.png" alt="">
+                          <div class="card__content card__content--tiktok">
+                             <p class="card__title">Tik Tok</p>
+                             <p class="card__description">Спонсор диградации твашего ребенка</p>
+                          </div>
+                        </li>
+
+
+                        <li class="card">
+                          <img class="card__img" src="/img/гпт.png" alt="">
+                          <div class="card__content card__content--gpt">
+                             <p class="card__title">Chat GPT</p>
+                             <p class="card__description">Делал этот сайт</p>
+                          </div>
+                        </li>
+                    </ul>
+                     
+                 </div>
+                
+                
+            </div>
+        </div>
+    </div>
+    <section class="skils">
+        <div class="skils__container container">
+             <h1 class="skils__title title">Мои скилы</h1>
+             <div class="skils__content">
+                <ul class="skils__list">
+                    <li class="item">
+                        <div class="item__info">
+                            <img src="/img/HTML.png" alt="" class="item__img">
+                            <p class="item__description">HTML</p>
+                            
+                        </div>
+                        <p class="item__p">
+                            Тут должен быть текст о том, как хорошо я знаю HTML
+                        </p>
+                        
+                    </li>
+                    <li class="item">
+                        <div class="item__info">
+                            <img src="/img/CSS.png" alt="" class="item__img">
+                            <p class="item__description">CSS</p>
+                            
+                        </div>
+                        <p class="item__p">
+                            Тут должен быть текст о том, как хорошо я знаю CSS
+                        </p>
+                        
+                    </li>
+                    <li class="item">
+                        <div class="item__info">
+                            <img src="/img/JS.png" alt="" class="item__img">
+                            <p class="item__description">JS</p>
+                            
+                        </div>
+                        <p class="item__p">
+                            Тут должен быть текст о том, как хорошо я знаю JS...Но я не знаю JS
+                        </p>
+                        
+                    </li>
+
+                </ul>
+             </div>
+        </div>
+    </section>
+    
+</body>
+</html>
